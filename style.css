@@ -1,0 +1,94 @@
+/* The fonts are stored with the site, so visitors' browsers never contact a font company. */
+@font-face{font-family:Saira;src:url(fonts/saira-black.woff2) format("woff2");font-weight:900;font-display:swap}
+@font-face{font-family:Nunito;src:url(fonts/nunito.woff2) format("woff2");font-weight:200 1000;font-display:swap}
+
+/* Studio colours */
+:root{color-scheme:light;--yellow:#FFC400;--orange:#FF8A1F;--cream:#FFF4D6;--navy:#1E1838}
+
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--navy);color:var(--navy);font:600 17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Saira,"Arial Black",sans-serif;font-weight:900;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(42px,6.4vw,80px)}
+h2{font-size:clamp(36px,5vw,60px)}
+h3{font-size:21px;line-height:1.2}
+p{margin:0;max-width:60ch;text-wrap:pretty}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:2px}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px;border-radius:6px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+
+/* Top of the page */
+.hero{position:relative;background:var(--orange);overflow:hidden}
+.hero .slice{position:absolute;aspect-ratio:1;animation:spin 90s linear infinite}
+.hero .one{width:clamp(210px,34vw,480px);right:-7vw;top:-9vw}
+@keyframes spin{to{transform:rotate(1turn)}}
+header{position:relative;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding-block:20px}
+header img{width:150px}
+nav{display:flex;gap:4px;background:var(--navy);color:var(--cream);border-radius:99px;padding:4px}
+nav a{padding:9px 16px;border-radius:99px;text-decoration:none;font-weight:800;font-size:16px}
+nav a:hover,nav a[aria-current]{background:var(--yellow);color:var(--navy)}
+.intro{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center;gap:24px;padding-block:clamp(16px,3vw,40px) clamp(110px,14vw,190px)}
+.intro p{font-size:clamp(18px,1.8vw,22px);line-height:1.45;font-weight:700;max-width:30ch;margin:20px 0 28px}
+.intro img{width:min(100%,460px);margin-inline:auto}
+.button{display:inline-block;background:var(--navy);color:var(--cream);border:0;border-radius:99px;padding:14px 26px;font:800 18px/1.2 Nunito,system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.button:hover{background:var(--cream);color:var(--navy)}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.wind .button{background:var(--yellow);color:var(--navy)}
+.wind .line{background:none;color:var(--cream);box-shadow:inset 0 0 0 2px var(--cream)}
+.wind .button:hover{background:var(--cream);color:var(--navy)}
+
+/* Tom's Turkey */
+.turkey{background:var(--yellow)}
+.drips{display:block;width:100%;height:clamp(70px,10vw,140px);position:absolute;left:0;bottom:-1px}
+.turkey .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:center;gap:clamp(24px,4vw,56px);padding-block:clamp(48px,7vw,96px)}
+.turkey p,.wind p{font-size:clamp(18px,1.7vw,21px);margin-top:18px;max-width:38ch}
+.tags{list-style:none;display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:20px 0 0}
+.tags li{font-weight:800;border:2px solid var(--navy);border-radius:8px;padding:4px 12px}
+
+/* Wind-Writ */
+.wind{background:var(--navy);color:var(--cream)}
+.wind .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);align-items:center;gap:clamp(24px,4vw,56px);padding-block:clamp(56px,7vw,96px)}
+
+/* Game pictures: side by side for Tom's Turkey, overlapping for Wind-Writ */
+.shots{position:relative;padding-bottom:9%}
+.shots img{border-radius:16px}
+.turkey .shots{display:grid;grid-template-columns:1.745fr .605fr;gap:clamp(8px,1.2vw,16px);padding:0}
+.shots .badge{position:absolute;left:-4%;bottom:0;width:30%;border:4px solid var(--navy)}
+
+/* Contact */
+.contact{background:var(--orange)}
+.contact .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px 48px;padding-block:clamp(48px,6vw,80px)}
+.contact p{margin-top:12px;font-weight:700}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px}
+.mail a{font:900 clamp(21px,2.6vw,32px)/1.2 Saira,"Arial Black",sans-serif}
+
+/* Privacy policy page (privacy.html) */
+.privacy{background:var(--cream)}
+.privacy .wrap{padding-block:clamp(52px,7vw,96px)}
+.privacy .short{font-size:clamp(20px,2.2vw,26px);line-height:1.4;font-weight:800;margin-top:20px;max-width:44ch}
+.points{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px clamp(32px,6vw,80px);margin-top:40px}
+.points p{margin-top:8px}
+.date{margin-top:40px;font-size:16px}
+
+footer{background:var(--navy);color:var(--cream)}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;padding-block:36px}
+footer img{width:170px}
+footer p{display:flex;flex-wrap:wrap;align-items:center;gap:0 20px}
+footer p a{padding-block:10px}
+
+/* Plain orange top bar for pages other than the home page */
+.bar{background:var(--orange)}
+.privacy h1{font-size:clamp(36px,5vw,60px)}
+.privacy h2{font-size:21px;line-height:1.2}
+
+@media(max-width:640px){
+  .intro,.turkey .wrap,.wind .wrap,.points{grid-template-columns:minmax(0,1fr)}
+  .intro img{width:min(72%,290px)}
+  .shots .badge{left:4%}
+  .wind .shots{order:-1}
+  header img{width:120px}
+  nav a{padding:10px 12px}
+  .hero .one{top:-60px;right:-90px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero .slice{animation:none}}

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Xtra Pulp</title>
+<meta name="claude:search" content="Website for Xtra Pulp, a small game studio. The home page shows the studio's games, Wind-Writ and Tom's Turkey, with links to play them and a contact email with a copy button. A small link at the bottom opens the privacy policy. Bright orange, yellow and navy, with a waving juice carton, dripping juice and game screenshots.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Xtra Pulp is a small game studio squeezing out all kinds of games, including Wind-Writ and Tom's Turkey.">
+<!-- The card shown when someone shares the link on Discord and social apps. -->
+<link rel="canonical" href="https://xtrapulp.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Xtra Pulp">
+<meta property="og:title" content="Xtra Pulp">
+<meta property="og:description" content="A small game studio squeezing out all kinds of games. Play Wind-Writ and Tom's Turkey.">
+<meta property="og:url" content="https://xtrapulp.com/">
+<meta property="og:image" content="https://xtrapulp.com/images/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FF8A1F">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/icon-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="hero">
+  <img class="slice one" src="images/slice.svg" alt="">
+  <header class="wrap">
+    <img src="images/logo-on-light.svg" width="500" height="174" alt="Xtra Pulp">
+    <nav aria-label="Main">
+      <a href="#games">Games</a>
+      <a href="#contact">Contact</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </header>
+  <div class="wrap intro">
+    <div>
+      <h1>Small studio, extra pulp.</h1>
+      <p>Xtra Pulp is a small game studio squeezing out all kinds of games.</p>
+      <a class="button" href="#games">See the games</a>
+    </div>
+    <img src="images/mascot.svg" width="306" height="327" alt="The Xtra Pulp mascot, a waving juice carton with a straw">
+  </div>
+  <svg class="drips" viewBox="0 0 1200 140" preserveAspectRatio="none" aria-hidden="true"><path fill="#1E1838" d="M0 140H1200V38C1172 38 1170 74 1144 74S1118 34 1088 34S1052 112 1020 112S988 40 952 40S914 62 886 62S856 30 820 30S780 134 744 134S710 44 672 44S634 82 604 82S574 32 536 32S500 56 470 56S440 36 404 36S368 120 332 120S298 42 262 42S226 70 196 70S166 30 130 30S94 98 62 98S30 40 0 40Z"/></svg>
+</div>
+
+<main>
+  <section class="wind" id="games">
+    <div class="wrap">
+      <div>
+        <h2>Wind-Writ</h2>
+        <p>Captain your own ship in 1550. Sail between real harbors, trade goods and fight battles at sea.</p>
+        <!-- Game links. To add one (itch.io, Google Play, Steam), copy a line and change the address and the words.
+             class="button" is the main one, class="button line" is the outlined one. -->
+        <div class="links">
+          <a class="button" href="https://windwrit.duckdns.org">Play Wind-Writ</a>
+          <a class="button line" href="https://discord.gg/6m6C9hfrbP">Join the Discord</a>
+        </div>
+      </div>
+      <div class="shots">
+        <img src="images/wind-writ-at-sea.webp" width="1600" height="1000" alt="Wind-Writ in play: a pixel-art ship sailing the sea between two coasts">
+        <img class="badge" src="images/wind-writ-logo.webp" width="512" height="512" alt="Wind-Writ logo: a sailing ship in front of a compass">
+      </div>
+    </div>
+  </section>
+
+  <section class="turkey">
+    <div class="wrap">
+      <div class="shots">
+        <img src="images/toms-turkey.webp" width="1232" height="706" alt="Tom’s Turkey: a crowned turkey and a hen face off in a farmyard">
+        <img src="images/toms-turkey-fight.webp" width="780" height="1290" alt="A fight in the game: two turkeys, health bars, and buttons to attack, defend or dodge">
+      </div>
+      <div>
+        <h2>Tom’s Turkey</h2>
+        <p>Hatch, train and battle your own prize turkeys.</p>
+        <ul class="tags"><li>Free to play</li><li>Never pay-to-win</li></ul>
+        <!-- Game links: same as above. -->
+        <div class="links">
+          <a class="button" href="https://claude.ai/artifact/U2a11veMyb2HQ4rDAnUx6u">Play Tom’s Turkey</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div>
+        <h2>Say hello</h2>
+        <p>Questions, bugs or ideas are all welcome.</p>
+      </div>
+      <div class="mail">
+        <a href="mailto:hello@xtrapulp.com">hello@xtrapulp.com</a>
+        <button class="button" id="copy" type="button">Copy email</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="images/logo-on-dark.svg" width="500" height="174" alt="Xtra Pulp">
+    <p><a href="privacy.html">Privacy policy</a> <span>© 2026 Xtra Pulp</span></p>
+  </div>
+</footer>
+
+<script>
+// Copies the email address when the button is clicked.
+{
+  const button = document.getElementById('copy');
+  button.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText('hello@xtrapulp.com');
+      button.textContent = 'Copied';
+    } catch {
+      button.textContent = 'Select the address to copy';
+    }
+    setTimeout(() => { button.textContent = 'Copy email'; }, 2500);
+  });
+}
+</script>
+</body>
+</html>
