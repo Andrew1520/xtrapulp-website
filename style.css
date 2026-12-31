@@ -69,6 +69,7 @@ nav a:hover,nav a[aria-current]{background:var(--yellow);color:var(--navy)}
 .privacy .short{font-size:clamp(20px,2.2vw,26px);line-height:1.4;font-weight:800;margin-top:20px;max-width:44ch}
 .points{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px clamp(32px,6vw,80px);margin-top:40px}
 .points p{margin-top:8px}
+.points ul{margin:8px 0 0;padding-left:22px}
 .date{margin-top:40px;font-size:16px}
 
 footer{background:var(--navy);color:var(--cream)}
